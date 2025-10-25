@@ -1,0 +1,38 @@
+﻿@model HailaDrumApp.Models.Trip
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Add Trip</h1>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label asp-for="StartLocation"></label>
+        <input asp-for="StartLocation" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label asp-for="EndLocation"></label>
+        <input asp-for="EndLocation" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label asp-for="DistanceKm"></label>
+        <input asp-for="DistanceKm" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label asp-for="DurationHours"></label>
+        <input asp-for="DurationHours" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label asp-for="FuelUsedL"></label>
+        <input asp-for="FuelUsedL" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label asp-for="TotalCostLei"></label>
+        <input asp-for="TotalCostLei" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label asp-for="Stops"></label>
+        <input asp-for="Stops" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary">Save</button>
+</form>

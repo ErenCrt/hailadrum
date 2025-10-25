@@ -1,0 +1,38 @@
+﻿@model IEnumerable<HailaDrumApp.Models.Trip>
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>All Trips</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Start</th>
+            <th>End</th>
+            <th>Distance (km)</th>
+            <th>Duration (h)</th>
+            <th>Fuel Used (L)</th>
+            <th>Total Cost</th>
+            <th>Created At</th>
+            <th>Stops</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var trip in Model)
+        {
+            <tr>
+                <td>@trip.StartLocation</td>
+                <td>@trip.EndLocation</td>
+                <td>@trip.DistanceKm</td>
+                <td>@trip.DurationHours</td>
+                <td>@trip.FuelUsedL</td>
+                <td>@trip.TotalCostLei</td>
+                <td>@trip.CreatedAt.ToShortDateString()</td>
+                <td>@trip.Stops</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a class="btn btn-primary" href="@Url.Action("Create")">Add Trip</a>
