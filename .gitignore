@@ -1,0 +1,35 @@
+# Visual Studio cache
+.vs/
+
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider IDE files (if using JetBrains Rider)
+.idea/
+
+# ASP.NET Core publish folder
+publish/
+
+# Node/npm packages (if used)
+node_modules/
+
+# Logs
+*.log
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+
+# Resharper files
+_ReSharper*/
+
+# JetBrains Rider files
+.idea/
